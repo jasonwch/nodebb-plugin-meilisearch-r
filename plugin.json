@@ -110,6 +110,10 @@
 			"method": "deindexMessage"
 		},
 		{
+			"hook": "action:messaging.purge",
+			"method": "deindexMessagesPurge"
+		},
+		{
 			"hook": "filter:search.query",
 			"method": "search"
 		},
